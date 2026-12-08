@@ -1,0 +1,9 @@
+
+# Local generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+.env
+.env.*
